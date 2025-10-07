@@ -1,0 +1,30 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"compatibility_date": "2025-04-01",
+	"main": "src/index.ts",
+	"name": "my-auth-app",
+	"upload_source_maps": true,
+	"kv_namespaces": [
+		{
+			"binding": "AUTH_STORAGE",
+			"id": "ba61db2c7ce547499d2712f56c8ec92e"
+		}
+	],
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "my_auth_db",
+			"database_id": "1d1cb208-fe97-4c9e-8073-e9ccca940e42"
+		}
+	],
+	"observability": {
+		"enabled": true
+	},
+	
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"assets": {
+    "directory": "./public"
+  }
+}

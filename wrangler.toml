@@ -1,0 +1,8 @@
+[[d1_databases]]
+binding = "DB"
+database_name = "my_auth_db"
+database_id = "1d1cb208-fe97-4c9e-8073-e9ccca940e42"
+
+[[kv_namespaces]]
+binding = "AUTH_STORAGE"
+id = "ba61db2c7ce547499d2712f56c8ec92e"

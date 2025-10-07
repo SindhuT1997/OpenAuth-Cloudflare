@@ -1,0 +1,215 @@
+/* --- Base Styles --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1a1a2e; /* Deep, dark purple-blue background */
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif; /* A more modern and readable font */
+  display: flex;
+  color: #e4e4e7; /* Light gray text for contrast */
+}
+
+/* --- Dashboard Layout --- */
+.dashboard-container {
+  display: flex;
+  width: 100%;
+}
+
+main {
+  flex-grow: 1;
+  padding: 2rem 3rem;
+  overflow-y: auto;
+}
+
+header {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 2rem;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.user-profile .username {
+  font-weight: 600;
+  color: #a78bfa;
+}
+
+.user-profile .user-role {
+  background-color: #555;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* --- View Transitions --- */
+.view {
+  transition: opacity 0.5s ease-in-out;
+}
+
+.view.hidden {
+  display: none;
+}
+/* --- Sidebar --- */
+.sidebar {
+  width: 16rem;
+  background: linear-gradient(180deg, #2c2b42, #1a1a2e); /* Subtle dark gradient */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 2.5rem 1.5rem;
+  box-shadow: 4px 0 20px rgba(0, 0, 0, 0.3); /* Deeper shadow for depth */
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 3rem;
+  letter-spacing: 1.5px;
+  color: #a78bfa; /* Vibrant violet accent */
+}
+
+/* --- Navigation Buttons --- */
+.nav-btn {
+  padding: 0.85rem 1.2rem;
+  text-align: left;
+  border-radius: 0.75rem;
+  background: none;
+  border: none;
+  color: #e4e4e7;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease; /* Smoother transitions */
+  margin-bottom: 0.75rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.nav-btn .icon {
+  font-size: 1.2rem;
+  color: #a78bfa;
+  transition: color 0.3s ease;
+}
+
+.nav-btn:hover {
+  background-color: rgba(167, 139, 250, 0.1); /* Lighter hover effect */
+  color: #a78bfa;
+  transform: translateY(-2px); /* Slight lift on hover */
+}
+
+.nav-btn:hover .icon {
+  color: white; /* Icon color changes on hover */
+}
+
+.nav-btn.active {
+  background-color: #a78bfa;
+  color: #1a1a2e;
+  font-weight: bold;
+  box-shadow: 0 4px 15px rgba(167, 139, 250, 0.3);
+  transition: all 0.3s ease;
+}
+
+.nav-btn.active .icon {
+  color: #1a1a2e;
+}
+
+.logout-btn {
+  width: 100%;
+  padding: 0.85rem 1.2rem;
+  background: #a78bfa;
+  color: #1a1a2e;
+  font-weight: bold;
+  border: none;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  box-shadow: 0 4px 15px rgba(167, 139, 250, 0.3);
+}
+
+.logout-btn:hover {
+  background-color: #9275d2;
+  transform: translateY(-2px);
+}
+
+.sidebar form {
+  margin-top: auto;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(167, 139, 250, 0.2);
+}
+
+/* --- Main Content Area --- */
+main {
+  flex: 1;
+  padding: 3rem;
+  background-color: #1a1a2e;
+  overflow-y: auto;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #e4e4e7;
+  margin-bottom: 1.5rem;
+  letter-spacing: 1px;
+}
+
+p {
+  color: #b3b3b3;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.card {
+  background: #252438;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #3d3b50;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.card h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #a78bfa;
+  margin-bottom: 0.75rem;
+}
+
+.card p {
+  color: #b3b3b3;
+  margin-bottom: 0;
+}
+/*  */
